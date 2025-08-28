@@ -1,0 +1,1 @@
+A protocol is a set of rules that decides how data is sent and received between devices on a network. It makes sure computers and systems can understand each other, even if they are made by different companies. Examples include HTTP for websites and TCP/IP for the internet.
