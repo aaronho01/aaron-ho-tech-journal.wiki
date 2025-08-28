@@ -1,0 +1,1 @@
+The transport layer ensures reliable data delivery and manages data flow. TCP (reliable, ordered delivery) and UDP (faster, but less reliable) operate here. It breaks large messages into smaller chunks and reassembles them.
