@@ -1,0 +1,1 @@
+Manages communication between devices on the same network segment. It handles error detection and ensures data frames reach the right device on the local network (like within your home WiFi).
