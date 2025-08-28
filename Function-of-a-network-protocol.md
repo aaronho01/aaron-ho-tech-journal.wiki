@@ -1,0 +1,1 @@
+A network protocol is a set of rules that computers follow to talk to each other. It decides how data is packaged, sent, and understood so devices can share information. Without protocols, different devices would not be able to communicate.
