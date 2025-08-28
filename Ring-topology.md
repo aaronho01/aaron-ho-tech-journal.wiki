@@ -1,0 +1,1 @@
+In a ring topology, devices are connected in a closed loop, and data travels in one direction around the ring. If one device or link breaks, the network can be disrupted.
