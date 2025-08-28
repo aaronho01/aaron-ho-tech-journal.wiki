@@ -1,0 +1,1 @@
+Manages connections between applications on different devices. It establishes, maintains, and terminates communication sessions. It's what's keeping your video call connected.
