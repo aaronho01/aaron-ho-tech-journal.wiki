@@ -1,0 +1,1 @@
+The network layer handles routing data between different networks using IP addresses. This is where your data figures out the best path from your computer to a website across the internet.
