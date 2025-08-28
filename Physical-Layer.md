@@ -1,0 +1,1 @@
+The actual physical connection: cables, wireless signals, electrical impulses, and hardware like network cards. Think of it as the "road" that data travels on
