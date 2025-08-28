@@ -1,0 +1,1 @@
+In a star topology, all devices are connected to a central hub or switch. The hub controls communication, and if it fails, the whole network stops.
