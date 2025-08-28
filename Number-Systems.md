@@ -1,6 +1,3 @@
-# Summary
-***
-# Definitions
-***
-# Questions
-***
+## Summary
+## Definitions
+## Questions
