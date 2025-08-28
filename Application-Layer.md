@@ -1,1 +1,1 @@
-The application layer consists of things like web browsers, email clients, file transfer programs. It provides network services directly to end-user applications.
+The application layer consists of things like web browsers, email clients, and file transfer programs. It provides network services directly to end-user applications.
