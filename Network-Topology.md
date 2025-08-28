@@ -1,1 +1,1 @@
-A network topology is the way devices in a network are arranged and connected to each other. It shows the physical setup (like cables and devices) or the logical flow of data. Common types include [[star]], [[bus]], and [[ring]] topologies.
+A network topology is the way devices in a network are arranged and connected to each other. It shows the physical setup (like cables and devices) or the logical flow of data. Common types include the [[Star Topology]], [[Bus Topology]], and [[Ring Topology]].
