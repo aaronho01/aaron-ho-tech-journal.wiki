@@ -1,0 +1,1 @@
+Standards in ITS are agreed-upon rules that guide how technology is built and used. They make sure hardware, software, and networks can work together and share information correctly. Standards also help improve safety, security, and consistency across different systems.
