@@ -1,4 +1,5 @@
 ## Summary
 ## Definitions
 + [[Octal]] is a base8 system used for ASCII and chmod among other things. It goes from 0-7.
++ [[Binary]] is a base2 system that can express the numbers 0-255 in 8 bits.
 ## Questions
