@@ -1,6 +1,5 @@
 ## Summary
-+ [[Star, Ring, and Bus Topologies]]
-+ [[What is a Network Protocol]]
++ [[Communications, Network, and the Internet]]
 ## Definitions
 + [[Star Topology]]
 ## Questions
