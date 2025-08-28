@@ -1,0 +1,1 @@
+The internet began in the late 1960s with ARPANET, a U.S. research project that connected a few universities so computers could share data. Over the 1970s and 1980s key technologies like email and the TCP/IP rules for sending data were developed, and the World Wide Web in the early 1990s made the internet easy for everyday people to use.
