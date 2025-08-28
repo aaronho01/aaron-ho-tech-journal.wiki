@@ -1,0 +1,1 @@
+Handles data formatting, encryption, and compression. It translates data into formats that applications can understand and secures data for transmission.
