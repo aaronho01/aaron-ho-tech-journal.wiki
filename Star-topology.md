@@ -1,0 +1,1 @@
+Star topology refers to a network layout where every device (computer, printer, etc.) is connected directly to a single central device (a switch or hub). All communication between devices goes through that central point.
