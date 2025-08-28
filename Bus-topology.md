@@ -1,0 +1,1 @@
+In a bus topology, all devices share one main cable (the “bus”) to send and receive data. If the cable fails, the whole network goes down.
