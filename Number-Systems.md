@@ -6,6 +6,8 @@
 + [[Understanding Hexadecimal]]
 + [[Computer Words]]
 + [[Signed and Unsigned Numbers]]
++ [[Making Numbers Bigger with Zero Extension]]
++ [[Making Numbers Bigger with Sign Extension]]
 ## Definitions
 + [[Common Number Systems]]
 + [[Zero Extension]]
