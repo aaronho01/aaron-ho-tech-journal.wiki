@@ -4,7 +4,7 @@
 + [[The OSI Model]]
 + [[Ethernet Packets (CSMA/CD)]]
 + [[Mac Addresses]]
-+ [[IPv4 and IPv6]]
++ [[IPv4 Addresses]]
 
 ## Definitions
 + [[Standards]]
