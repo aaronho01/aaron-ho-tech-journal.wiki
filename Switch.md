@@ -1,0 +1,1 @@
+A switch connects multiple devices in a network and sends data only to the device it is meant for. This makes communication faster and more efficient.
