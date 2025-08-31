@@ -1,1 +1,1 @@
-The computer's language. Uses only 2 digits: 0 and 1. Everything inside a computer is ultimately stored and processed as binary because computers work with electrical switches that are either ON (1) or OFF (0). When you reach 2 in binary, you write it as "10".
+Uses only 2 digits: 0 and 1. Everything inside a computer is ultimately stored and processed as binary because computers work with electrical switches that are either ON (1) or OFF (0). When you reach 2 in binary, you write it as "10".
