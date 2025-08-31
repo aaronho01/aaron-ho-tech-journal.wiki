@@ -1,1 +1,1 @@
-The programmer's shortcut. Uses 16 "digits": 0-9, then A, B, C, D, E, F (where A=10, B=11, C=12, D=13, E=14, F=15). It's popular because it's a compact way to represent binary - each hex digit represents exactly 4 binary digits.
+Uses 16 "digits": 0-9, then A, B, C, D, E, F (where A=10, B=11, C=12, D=13, E=14, F=15). It's popular because it's a compact way to represent binary - each hex digit represents exactly 4 binary digits.
