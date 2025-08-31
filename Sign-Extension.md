@@ -1,0 +1,1 @@
+Copying the first bit (sign bit) to the left when making a signed binary number bigger, so it stays positive or negative.
