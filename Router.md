@@ -1,0 +1,1 @@
+A router links different networks together, such as your home network and the internet, and makes sure data goes to the right place.
