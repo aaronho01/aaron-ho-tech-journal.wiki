@@ -1,0 +1,1 @@
+Private IPv4 addresses are special addresses used inside home, school, or business networks. They are not used on the public internet and usually start with 10., 172.16–31., or 192.168.. Devices in the same private network use these addresses to talk to each other. A router then uses one public IP address to connect the whole network to the internet.
