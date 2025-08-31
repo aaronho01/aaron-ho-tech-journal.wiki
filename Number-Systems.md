@@ -8,4 +8,6 @@
 + [[Signed and Unsigned Numbers]]
 ## Definitions
 + [[Common Number Systems]]
++ [[Zero Extension]]
++ [[Sign Extension]]
 ## Questions
