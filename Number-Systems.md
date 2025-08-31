@@ -5,8 +5,4 @@
 + [[Applying the Rules to Other Number Systems]]
 ## Definitions
 + [[Common Number Systems]]
-+ [[Hexadecimal]]
-+ [[Decimal]]
-+ [[Octal]]
-+ [[Binary]]
 ## Questions
