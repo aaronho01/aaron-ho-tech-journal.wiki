@@ -1,0 +1,1 @@
+A hub also connects devices, but it sends data to all devices at once instead of just the right one, which makes it slower and less efficient than a switch.
