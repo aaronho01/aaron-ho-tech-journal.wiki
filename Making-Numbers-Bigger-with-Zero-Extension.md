@@ -1,0 +1,1 @@
+Sometimes you need to convert a small number to a bigger format, and for unsigned numbers, this is easy because you just add zeros to the left. For example, when converting from 16-bit to 32-bit, a 16-bit version like 1010110011001100 becomes 00000000000000001010110011001100 in 32-bit form.
