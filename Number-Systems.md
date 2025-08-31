@@ -4,6 +4,7 @@
 + [[Understanding Position Values in Number Systems]]
 + [[Applying the Rules to Other Number Systems]]
 ## Definitions
++ [[Number Systems]]
 + [[Hexadecimal]]
 + [[Decimal]]
 + [[Octal]]
