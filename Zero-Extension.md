@@ -1,0 +1,1 @@
+Zero extension is the process of converting an unsigned number from a smaller bit size to a larger bit size by adding zeros to the left side of the binary number. This method preserves the original value of positive numbers when you need to represent them using more bits.
