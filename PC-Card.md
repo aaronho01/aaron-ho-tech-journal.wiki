@@ -1,0 +1,1 @@
+A PC card, or Network Interface Card, is a type of network adapter that can be added to a computer to give it network access.
