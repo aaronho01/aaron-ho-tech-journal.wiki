@@ -1,1 +1,1 @@
-What we use every day. Uses 10 digits: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. When you count to 10, you run out of single digits and start over with 10, 11, 12, etc. This is the "normal" counting system humans naturally use.
+Uses 10 digits: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. When you count to 10, you run out of single digits and start over with 10, 11, 12, etc. This is the "normal" counting system humans naturally use.
