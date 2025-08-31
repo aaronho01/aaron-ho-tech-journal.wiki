@@ -1,1 +1,1 @@
-Binary is a base2 number system that can express the numbers 0-255 in 8 bits. Ones and zeroes represent a voltage level, where 1 represents on and 0 represents off.
+The computer's language. Uses only 2 digits: 0 and 1. Everything inside a computer is ultimately stored and processed as binary because computers work with electrical switches that are either ON (1) or OFF (0). When you reach 2 in binary, you write it as "10".
