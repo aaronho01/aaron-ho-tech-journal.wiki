@@ -13,3 +13,4 @@
 + [[Protocol]]
 + [[Network Topology]]
 ## Questions
+If modern networking methods are faster and more secure, why do so many places still use old setups? What stops them from upgrading?
