@@ -1,0 +1,1 @@
+A network adapter is the part of a device that allows it to connect to a network, either through a cable or Wi-Fi.
