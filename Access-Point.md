@@ -1,0 +1,1 @@
+An access point lets wireless devices connect to a wired network, providing or extending Wi-Fi coverage.
