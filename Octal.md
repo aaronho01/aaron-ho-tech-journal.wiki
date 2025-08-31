@@ -1,1 +1,1 @@
-Octal is a base8 number system used for ASCII and chmod among other things. It goes from 0-7.
+Uses 8 digits: 0, 1, 2, 3, 4, 5, 6, 7. When you reach 8, you write it as "10" in octal. Less commonly used today, but you might see it in file permissions on Linux systems or in ASCII.
