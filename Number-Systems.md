@@ -13,4 +13,4 @@
 + [[Zero Extension]]
 + [[Sign Extension]]
 ## Questions
-How are negative numbers and integer arithmetic implemented in binary? And how does it affect addition, overflow, and bitwise operations?
+How are negative numbers stored in binary, and how does this affect addition, overflow, and bitwise operations with integers?
