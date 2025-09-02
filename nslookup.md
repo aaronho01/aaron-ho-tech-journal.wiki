@@ -1,0 +1,1 @@
+DNS lookup tool to resolve domain names to IP addresses (enter interactive mode, then type domain names).
