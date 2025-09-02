@@ -1,0 +1,1 @@
+Tests connectivity to a specific target (use with gateway IP or external sites like google.com)
