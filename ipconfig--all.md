@@ -1,0 +1,1 @@
+Displays detailed network configuration including IP address, subnet mask, default gateway, physical (MAC) address and DNS servers
