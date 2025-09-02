@@ -2,4 +2,4 @@
 [[Introduction to Computer Networks]]
 
 ## Labs
-[[Network Connectivity Testing]]
+[[Network Connectivity Testing (Class Lab 1-1)]]
