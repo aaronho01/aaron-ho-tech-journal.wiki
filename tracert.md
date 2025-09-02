@@ -1,0 +1,1 @@
+Traces the route packets take to reach a destination, showing all router hops along the path. Can be helpful with troubleshooting.
