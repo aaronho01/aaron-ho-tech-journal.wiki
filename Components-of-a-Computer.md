@@ -1,5 +1,5 @@
 + [[Processor Overview and Basics]]
-+ [[Processor Cache and Clocking]]
 + [[Graphics Processing Unit]]
++ [[Random Access Memory]]
 + [[Processor Cooling]]
 + [[Chipsets]]
