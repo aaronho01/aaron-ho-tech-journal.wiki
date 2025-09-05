@@ -7,4 +7,5 @@ In this lab, I was introduced to Cisco's Packet Tracer tool. I created a simple 
 ## Problems
 The only problem I ran into was trying to enroll for the Cisco Packet Tracer 101 Course, which I swiftly realized did not exist.
 
-![](https://drive.google.com/file/d/1V2AlQBcESurpBxMd8Ks6eXkqhYrcKQCE/view?usp=drive_link)
+
+<img width="2560" height="1440" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/25872e02-601d-4cb6-a831-529d3647efd3" />
