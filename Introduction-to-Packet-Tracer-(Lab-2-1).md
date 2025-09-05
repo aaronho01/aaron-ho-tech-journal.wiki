@@ -1,5 +1,8 @@
 ## Summary
-This lab tested basic network connectivity and explored network paths by using command-line tools (ping, tracert, and nslookup) to check local network configuration, ping internal and external destinations, trace routes to websites, and resolve domain names to IP addresses.
+
 
 ## Key Commands
 + [[ping]]
+
+## Problems
+The only problem I ran into was trying to enroll for the Cisco Packet Tracer 101 Course, which I swiftly realized did not exist.
