@@ -2,5 +2,6 @@
 [[Introduction to Computer Networks]]
 
 ## Labs
-[[Network Connectivity Testing (Lab 1-1)]]    
+[[Network Connectivity Testing (Lab 1-1)]]  
+  
 [[Introduction to Packet Tracer (Lab 2-1)]]
