@@ -4,4 +4,6 @@
 ## Labs
 [[Network Connectivity Testing (Lab 1-1)]]  
   
-[[Introduction to Packet Tracer (Lab 2-1)]]
+[[Introduction to Packet Tracer (Lab 2-1)]]  
+  
+[[Observing LAN Activity (Lab 2-2)]]
