@@ -9,3 +9,4 @@
 + [[ALU]]
 + [[FPU]]
 ## Questions
++ Why do computers need special hardware just for decimals?
