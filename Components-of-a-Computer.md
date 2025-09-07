@@ -8,6 +8,7 @@
 ## Definitions
 + [[ALU]]
 + [[FPU]]
++ [[IEEE 754]]
 ## Questions
 + Why do computers need special hardware just for decimals?
 + What does it mean when a number is called “NaN” or “infinity” in computing?
