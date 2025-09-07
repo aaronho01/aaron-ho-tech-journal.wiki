@@ -8,5 +8,4 @@
 ## Definitions
 + [[ALU]]
 + [[FPU]]
-+ [[GPU]]
 ## Questions
