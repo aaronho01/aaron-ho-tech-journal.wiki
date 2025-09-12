@@ -2,7 +2,8 @@
 + [[Introduction to Computer Networks]]
 
 ## Labs
-+ [[Network Connectivity Testing (Lab 1-1)]]  
-+ [[Introduction to Packet Tracer (Lab 2-1)]]  
++ [[Network Connectivity Testing (Lab 1-1)]]
++ [[Introduction to Packet Tracer (Lab 2-1)]]
 + [[Observing LAN Activity (Lab 2-2)]]
 + [[ARP Observation (Lab 3-1)]]
++ [[Exploring Broadcast Domains (Lab 3-2)]]
