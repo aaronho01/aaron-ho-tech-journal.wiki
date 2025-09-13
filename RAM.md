@@ -2,3 +2,4 @@ RAM stands for Random Access Memory and is the main working memory of your compu
   
 + [[SDRAM]]
 + [[DDR RAM]]
++ [[SO-DIMM]]
