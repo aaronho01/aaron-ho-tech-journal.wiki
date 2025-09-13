@@ -4,6 +4,8 @@
 + [[Paging]]
 + [[Memory Management Requirements]]
 + [[Segmentation]]
++ [[Windows Disk Caching]]
++ [[Windows Memory Monitoring]]
 
 ## Definitions
 + [[RAM]]
