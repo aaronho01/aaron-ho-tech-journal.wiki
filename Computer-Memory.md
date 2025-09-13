@@ -6,5 +6,6 @@
 + [[Segmentation]]
 
 ## Definitions
++ [[RAM]]
 
 ## Questions
