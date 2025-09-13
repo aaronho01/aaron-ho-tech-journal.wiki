@@ -1,0 +1,1 @@
+Segmentation divides memory into sections with different purposes and protection levels. Each segment has specific permissions and size limits that control what programs can do with that memory. The most common segments are for code (program instructions), data (information storage), and stack (temporary storage), which helps keep these different parts separate and secure.
