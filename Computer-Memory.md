@@ -1,5 +1,9 @@
 ## Summaries
-+ [[Memory Management]]
++ [[Memory Partitioning]]
++ [[Virtual Memory]]
++ [[Paging]]
++ [[Memory Management Requirements]]
++ [[Segmentation]]
 
 ## Definitions
 
