@@ -6,6 +6,7 @@
 + [[Segmentation]]
 + [[Windows Disk Caching]]
 + [[Windows Memory Monitoring]]
++ [[Memory Module Compatibility]]
 
 ## Definitions
 + [[RAM]]
