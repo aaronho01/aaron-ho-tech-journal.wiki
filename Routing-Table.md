@@ -1,0 +1,1 @@
+A list stored in routers that shows the best paths to reach different networks. It helps routers decide where to send data packets.
