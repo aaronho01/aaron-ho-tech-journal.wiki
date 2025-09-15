@@ -1,0 +1,1 @@
+A system that finds the MAC address for a known IP address. It's needed because local delivery requires MAC addresses even when you only know the IP address.
