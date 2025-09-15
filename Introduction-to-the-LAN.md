@@ -7,5 +7,13 @@
 
 ## Definitions
 + [[Traffic]]
++ [[Bridge]]
++ [[Switch]]
++ [[Router]]
++ [[MAC Address]]
++ [[IP Address]]
++ [[Default Gateway]]
++ [[Routing Table]]
++ [[Address Resolution Protocol (ARP)]]
 
 ## Questions
