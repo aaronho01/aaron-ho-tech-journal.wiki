@@ -1,0 +1,1 @@
+The IP address of the router that devices use to send data outside their local network. It's like the on-ramp to get from local streets to the highway.
