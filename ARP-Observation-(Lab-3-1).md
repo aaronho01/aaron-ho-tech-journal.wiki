@@ -1,5 +1,5 @@
 ## Summary
-In this lab I captured and analyzed ARP traffic between my computer and one of my neighboring workstations.
+In this lab I captured and analyzed ARP traffic between my computer and one of my neighboring workstations. I found this lab very intuitive. If I wasn't familiar with you and I wanted to talk to you, I'd probably ask for your name. Address Resolution Protocol is very similar. It's like one computer telling another it's name and asking for one in return. I've used Wireshark a bunch before, so navigating the interface was not difficult.
 
 ## Key Commands
 + [[arp -d]]
