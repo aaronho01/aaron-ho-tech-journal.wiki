@@ -1,0 +1,1 @@
+Large networks are broken into smaller segments that can be managed independently but still communicate when needed. Each segment has its own address space and gateway for reaching other segments. This approach reduces broadcast traffic, improves security, and makes troubleshooting easier while maintaining full connectivity.
