@@ -2,6 +2,9 @@
 In this lab I captured and analyzed ARP traffic between my computer and one of my neighboring workstations.
 
 ## Key Commands
++ [[arp -d]]
++ [[arp -a]]
++ [[ping]]
 
 ## Results
 <img width="768" height="420" alt="unnamed" src="https://github.com/user-attachments/assets/0e4d13ef-8048-4b14-a055-527af972e6c6" />
