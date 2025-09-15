@@ -1,0 +1,1 @@
+Deletes entries from the ARP table. You can delete a specific entry by providing an IP address (like arp -d 192.168.1.1) or delete all entries with arp -d *. This forces your system to re-learn the MAC addresses when it next communicates with those devices.
