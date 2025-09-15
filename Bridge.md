@@ -1,0 +1,1 @@
+A networking device that connects two LANs and uses MAC addresses to decide where to send data. It learns which devices are on each side and only forwards data when necessary.
