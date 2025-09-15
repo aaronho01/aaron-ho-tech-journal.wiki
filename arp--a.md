@@ -1,0 +1,1 @@
+Displays the current ARP table, showing all IP addresses and their corresponding MAC addresses that your system has learned or cached. This lets you see which devices your computer knows about on the local network.
