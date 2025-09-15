@@ -1,0 +1,1 @@
+A unique physical address built into every network card. It's used for local delivery of data within a LAN, like a house address on a street.
