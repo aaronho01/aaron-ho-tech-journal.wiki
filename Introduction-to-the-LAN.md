@@ -17,3 +17,6 @@
 + [[Address Resolution Protocol (ARP)]]
 
 ## Questions
++ How much do these networking devices cost and what's the budget impact?  
++ Do networking devices from different companies work together?  
++ How much technical knowledge do you need to configure and maintain these devices?
