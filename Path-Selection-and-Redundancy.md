@@ -1,0 +1,1 @@
+Routers maintain tables of possible network paths and can choose different routes based on network conditions. If one path fails, routers can automatically find alternate routes to deliver data. This creates resilient networks where communication can continue even when some connections are broken or overloaded.
