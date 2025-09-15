@@ -1,0 +1,1 @@
+A logical address assigned to devices that allows them to be reached across different networks. It works like a postal address with zip codes for routing mail.
