@@ -1,5 +1,5 @@
 ## Readings
-+ [[Introduction to Computer Networks]]  
++ [[Introduction to Computer Networks]]
 + [[Introduction to the LAN]]
 
 ## Labs
