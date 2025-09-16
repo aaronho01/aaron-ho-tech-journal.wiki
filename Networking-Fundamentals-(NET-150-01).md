@@ -1,6 +1,6 @@
 ## Readings
-+ [[Introduction to Computer Networks]]
-+ [[Introduction to the LAN]]
++ [[Introduction to Computer Networks]]  
+[[Introduction to the LAN]]
 
 ## Labs
 + [[Network Connectivity Testing (Lab 1-1)]]
