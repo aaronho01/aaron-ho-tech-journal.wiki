@@ -1,5 +1,5 @@
 ## Summary
-In this lab I practiced pinging various destinations and analyzed the returned MAC address.
+In this lab I practiced pinging various destinations and analyzed the returned MAC address. I explored the reason that when pinging IP addresses on external networks, the destination MAC address is always the same. It is the MAC address of the Default Gateway.
 
 ## Key Commands
 + [[ipconfig /all]]
