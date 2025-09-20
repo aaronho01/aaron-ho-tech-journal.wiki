@@ -1,0 +1,1 @@
+A cylinder refers to all the tracks that are in the same position across all the platters in a hard drive stack, like imagining a can that goes straight through all the spinning disks at the same distance from the center.
