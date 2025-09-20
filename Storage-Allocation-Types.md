@@ -1,0 +1,6 @@
++ [[Contiguous Allocation]]
++ [[Linked-List Allocation]]
++ [[Segment-Based Allocation]]
++ [[Indexed Allocation]]
++ [[Multilevel Indexed Allocation]]
++ [[Inverted Allocation]]
