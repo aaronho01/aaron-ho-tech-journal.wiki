@@ -8,3 +8,4 @@ In this lab I used Cisco Packet Tracer to build a simple network with 4 PCs conn
 + [[ping]]
 
 ## Questions
++ Why did we have to change the subnet mask to 255.255.255.0 instead of the default Cisco gave us of 255.0.0.0?
