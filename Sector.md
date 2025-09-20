@@ -1,0 +1,1 @@
+A sector is the smallest individual unit of storage on a hard drive, typically holding 512 bytes of data, like a single parking space in a parking lot that can hold exactly one piece of information.
