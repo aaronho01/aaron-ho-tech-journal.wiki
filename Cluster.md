@@ -1,0 +1,1 @@
+A cluster is a group of sectors that the operating system treats as one unit when storing files, similar to how a parking lot might group several parking spaces together and rent them out as a set rather than individually.
