@@ -9,7 +9,7 @@ I save router configurations by going to the Config tab on the router and clicki
 Some helpful tips to remember are: the Fast Forward button helps get links back up quickly after powering devices back on, and sometimes the first ping between devices might fail in Packet Tracer, but subsequent pings usually work.
 
 ## Results
-<img width="1919" height="1123" alt="Screenshot 2025-09-21 130839" src="https://github.com/user-attachments/assets/161e4198-8b56-44a5-b83b-b35f631fca3f" />
+<img width="768" height="420" alt="Screenshot 2025-09-21 130839" src="https://github.com/user-attachments/assets/161e4198-8b56-44a5-b83b-b35f631fca3f" />
 
 
 ## Key Commands
