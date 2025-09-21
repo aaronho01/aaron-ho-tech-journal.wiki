@@ -25,5 +25,3 @@ How do you set which types of packets you want to see in Simulation Mode?
 
 ## Key Commands
 + [[ping]]
-
-## Questions
