@@ -13,5 +13,7 @@ Some helpful tips to remember are: the Fast Forward button helps get links back 
 
 
 ## Key Commands
++ [[ping]]
 
 ## Problems
++ It took me a while to figure out what I should be looking for when I was instructed to find and analyze an HTTP packet. I eventually realized I should be looking for activity on port 80, which is a common port for HTTP activity, and for a Layer 7 entry in the details.
