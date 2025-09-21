@@ -20,6 +20,8 @@ How do you set which types of packets you want to see in Simulation Mode?
 
 
 ## Results
+<img width="768" height="420" alt="Screenshot 2025-09-20 193834" src="https://github.com/user-attachments/assets/85945b75-6261-4c68-9635-1807c03d4b91" />
+
 
 ## Key Commands
 
