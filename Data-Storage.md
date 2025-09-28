@@ -4,6 +4,7 @@
 + [[Motherboard Design]]
 
 ## Key Terms
++ [[Storage Subsystem]]
 
 ## Questions
 Based on the chapter, what are the three most important components to think about if you were building a computer for yourself? How about if you were building a computer for another family member?  
