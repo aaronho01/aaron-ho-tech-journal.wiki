@@ -10,3 +10,10 @@
 
 
 ## Questions
+Have you ever had to use the Recovery Console to boot your computer? If so, discuss your experience with the tool: Was it easy to use? Were you able to solve the problem?  
+  
++
+  
+What is the usefulness of a tool like Windows Task Manager? Have you ever used this tool in the past, and for what purposes?  
+  
++
