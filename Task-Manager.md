@@ -1,0 +1,1 @@
+Task Manager shows you what's running on your computer right now and lets you close unresponsive programs. Press Ctrl+Shift+Esc to open it, and you'll see all your active applications, background processes, and how much CPU, memory, and disk each one is using. It's the quickest way to kill a frozen program or check if something is hogging your system resources.
