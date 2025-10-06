@@ -1,0 +1,1 @@
+The Advanced Boot Options menu lets you start Windows in alternative modes, with Safe Mode being the most common option. Safe Mode loads only essential drivers and services, making it easier to troubleshoot problems caused by buggy software or drivers. You access this menu through the Recovery Environment in Windows 10 and 11, or by pressing F8 during startup in older versions.
