@@ -12,3 +12,4 @@
 + [[Simple Routing Lab (Lab 4-2)]]
 + [[Simple 2-Network Packet Tracer Lab (Lab 4-3)]]
 + [[Routing Lab (Lab 5-1)]]
++ [[Classful Subnetting (Lab 6-2)]]
