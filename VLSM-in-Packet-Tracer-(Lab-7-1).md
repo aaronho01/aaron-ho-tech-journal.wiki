@@ -1,7 +1,7 @@
 ## Summary
 
 ## Results
-<img width="1920" height="1200" alt="Screenshot 2025-10-13 140120" src="https://github.com/user-attachments/assets/d59aadc7-b162-4118-be99-838ccfd29a10" />
+<img width="1919" height="802" alt="Screenshot 2025-10-13 140223" src="https://github.com/user-attachments/assets/0d4bb5bc-2586-48d7-a63c-68084f91afa5" />
 
 
 
