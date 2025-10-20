@@ -1,8 +1,8 @@
-+ [[Summary]]
+## Summary
 
-+ [[Results]]
+## Results
 
-+ [[Key Commands]]
+## Key Commands
 + [[ping]]
 
-+ [[Problems]]
+## Problems
