@@ -4,5 +4,6 @@
 
 ## Key Commands
 + [[ping]]
++ [[show ip route]]
 
 ## Problems
