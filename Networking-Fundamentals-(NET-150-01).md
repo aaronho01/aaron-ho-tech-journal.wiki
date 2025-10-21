@@ -15,3 +15,4 @@
 + [[Classful Subnetting (Lab 6-2)]]
 + [[VLSM in Packet Tracer (Lab 7-1)]]
 + [[Packet Tracer: Static Routing (Lab 9-1)]]
++ [[Packet Tracer: Static Routing Part II (Lab 9-2)]]
