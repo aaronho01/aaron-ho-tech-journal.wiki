@@ -1,7 +1,6 @@
 ## Summary
 
 ## Key Commands
-+ [[ip route]]
 + [[ping]]
 
 ## Results
