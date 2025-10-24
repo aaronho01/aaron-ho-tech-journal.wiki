@@ -1,4 +1,5 @@
 ## Summary
+In this lab I further explored static routing using Packet Tracer. I used the table I created in the previous lab to create two networks that were connected via a serial connection. I had to configure static routes to be able to communicate from one server to the other.
 
 ## Key Commands
 + [[ping]]
