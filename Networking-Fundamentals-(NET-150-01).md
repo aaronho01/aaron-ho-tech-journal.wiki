@@ -16,3 +16,4 @@
 + [[VLSM in Packet Tracer (Lab 7-1)]]
 + [[Packet Tracer: Static Routing (Lab 9-1)]]
 + [[Packet Tracer: Static Routing Part II (Lab 9-2)]]
++ [[Packet Tracer: Understanding RIP (Lab 10-1)]]
