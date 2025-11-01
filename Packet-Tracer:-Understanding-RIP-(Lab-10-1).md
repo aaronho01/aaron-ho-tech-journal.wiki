@@ -8,5 +8,7 @@ I entered global configuration mode and typed router rip to enable RIP, then use
 + [[ping]]
 
 ## Results
+<img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/6d76da07-2301-43e1-9dd4-16948171174b" />
+
 
 ## Problem
