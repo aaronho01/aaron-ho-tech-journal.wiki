@@ -4,6 +4,7 @@
 + [[Computer Memory]]
 + [[Computer Storage]]
 + [[Data Storage]]
++ [[Data Transmission]]
 + [[Exploring Windows]]
 + [[Networking Fundamentals]]
 + [[Computer and Network Security]]
