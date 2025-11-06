@@ -5,3 +5,4 @@ In this lab, I configured VLANs on Cisco switches to segment network traffic acr
 + [[ping]]
 
 ## Results
+<img width="1919" height="1199" alt="Screenshot 2025-11-06 000625" src="https://github.com/user-attachments/assets/c8f25ada-88be-4af4-aba5-d8bcabd54ba5" />
