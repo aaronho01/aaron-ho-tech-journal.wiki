@@ -9,4 +9,4 @@ In this lab, I explored inter-VLAN routing by implementing the "router on a stic
 
 
 ## Problems
-The main problem I encountered had to do with the last instructions in the lab. The lab instructions only tell me to do this to for the ENG subnet, when in reality, I have to do it with all three, changing the '10' in the commands to a '20' or '30' for the corresponding subnet and VLAN. I figured this out eventually, but it took me a bit.
+The main problem I encountered had to do with the last instructions in the lab. The lab instructions only tell me to do this to for the ENG subnet, but for some reason I had to do it with all three, changing the '10' in the commands to a '20' or '30' for the corresponding subnet and VLAN. I figured this out eventually, but it took me a bit.
