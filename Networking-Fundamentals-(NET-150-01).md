@@ -18,3 +18,4 @@
 + [[Packet Tracer: Static Routing Part II (Lab 9-2)]]
 + [[Packet Tracer: Understanding RIP (Lab 10-1)]]
 + [[Packet Tracer: VLANs in Packet Tracer (Lab 11-1)]]
++ [[Packet Tracer: VLANs in Packet Tracer Part 2 (Lab 11-2)]]
