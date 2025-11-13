@@ -1,4 +1,13 @@
 ## Readings
++ [[The CIA Triad]]
++ [[Malware Removal]]
++ [[Digital Security Certificates]]
++ [[Firewalls]]
++ [[Whitelists and Blacklists]]
++ [[Demilitarized Zone (DMZ)]]
++ [[NAT/PAT]]
++ [[Remote Access to Network Devices]]
++ [[Wireless Network Security Overview]]
 
 ## Guiding Questions
 Booting into Safe Mode is valuable for antivirus scans because it loads only the essential system drivers and services needed to run Windows, which means most malware won't be loaded into memory. When malware is actively running in normal mode, it can defend itself by blocking antivirus software, hiding its files, or even corrupting the scan process. In Safe Mode, the malware typically isn't running, so the antivirus can detect and remove infected files without interference. This is especially important for rootkits and other sophisticated malware that deeply embed themselves into the operating system. Safe Mode essentially levels the playing field by preventing the malware from fighting back during removal.  
