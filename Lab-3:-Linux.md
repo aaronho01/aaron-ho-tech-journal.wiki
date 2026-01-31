@@ -1,2 +1,3 @@
 In this lab, I configured a Linux DHCP/DNS server and a workstation, set the appropriate network settings, and created a new user with administrative (wheel) privileges. I verified that DNS was working by resolving hostnames and successfully pinging both external and internal systems. I also confirmed secure remote access by establishing an SSH connection from the workstation to the server, and reviewed the Bash command history to understand its purpose along with its security benefits and risks.
+  
 <img width="624" height="185" alt="Picture1" src="https://github.com/user-attachments/assets/c98275f1-93b3-4a98-8594-d81e9652b9a2" />
