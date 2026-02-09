@@ -1,0 +1,3 @@
+I disabled root SSH login by editing /etc/ssh/sshd_config and changing PermitRootLogin to "no", then restarted the SSH service. I tested this by trying to SSH as root from Windows, which was denied. The failed login showed up in /var/log/secure and in journalctl -u sshd. Root's UID is 0, and SSH blocks any account with UID 0 when PermitRootLogin is disabled.
+
+The /var/log/btmp file logs all failed login attempts system-wide and can be viewed with the lastb command. The journalctl -u sshd command shows all SSH service logs including both successful and failed connections. The main difference is that btmp only shows failed logins for the whole system, while journalctl shows everything related to the SSH service specifically.
