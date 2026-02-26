@@ -1,0 +1,4 @@
+This lab involved setting up a Windows Server Core machine called FS01 as a file server and managing it remotely from AD02 using RSAT. Server Core has no GUI, so all configuration like setting the hostname, static IP, and domain join was done through the sconfig command line tool. After adding FS01 to Server Manager on AD02, I installed the File Services role remotely and created a shared folder called Sales. I configured share permissions so only the Sales-Users security group had access, which meant Alice could access the share but Bob could not. Finally, I created a Group Policy using drive mapping preferences to automatically map the S: drive to the Sales share for anyone in the Sales-Users group, using item-level targeting to filter who receives the policy.
+
+
+<img width="1434" height="609" alt="Screenshot 2026-02-26 140814" src="https://github.com/user-attachments/assets/52955f10-dff2-4351-a7bb-e8f7168b6e6a" />
