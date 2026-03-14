@@ -1,0 +1,5 @@
+## Linux Domain Join
+I installed the required packages for domain joining including realmd, samba, oddjob, and sssd using dnf. I then joined the web01 server to the Active Directory domain using the realm join command with my admin account. The domain name had to be uppercase for it to work. I ran into an error that said KDC reply did not match expectations, which was fixed by changing aaron.local to AARON.LOCAL. After joining, I verified the connection with realm list and logged in as a domain user. I confirmed it worked by running id, whoami, and pwd.
+  
+## Apache and Firewall Configuration
+I installed the Apache web server using dnf install httpd. I then added HTTP and HTTPS services to the firewall permanently using firewall-cmd and reloaded the firewall to apply changes. I enabled and started the httpd service using systemctl. I removed the default welcome page and created a custom index.html file in the web root directory. I also installed PHP and restarted Apache so it could process PHP files. The site was accessible from the workstation by browsing to the server hostname.
