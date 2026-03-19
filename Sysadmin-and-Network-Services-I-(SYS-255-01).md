@@ -6,6 +6,7 @@
 + [[Lab 5: ADDS and Group Policy]]
 + [[Lab 6: Server Core / Remote Administrator Tools]]
 + [[Lab 7: Apache]]
++ [[Lab 8: Fixing DHCP]]
 
 ## Assignments
 + [[Linux File Permissions]]
